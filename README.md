@@ -43,7 +43,7 @@ Welcome to the official public issue tracker for **NvcLab** products.
 
 ### Security Vulnerabilities
 
-Please **do not** report security vulnerabilities in public issues. Submit a private report via [GitHub Private Vulnerability Reporting](https://github.com/NvcLab/HubSupports-issues/security/advisories/new) or contact [@NVCLabSupportBot](https://t.me/NVCLabSupportBot) — see [SECURITY.md](SECURITY.md) for details.
+Please **do not** report security vulnerabilities in public issues. Submit a private report via [GitHub Private Vulnerability Reporting](https://github.com/NvcLab/nvclab-issues/security/advisories/new) or contact [@NVCLabSupportBot](https://t.me/NVCLabSupportBot) — see [SECURITY.md](SECURITY.md) for details.
 
 ### Contact & Support
 
@@ -91,7 +91,7 @@ This repository does not host source code, so Pull Requests are automatically cl
 
 ### Уязвимости безопасности
 
-Пожалуйста, **не публикуйте** сообщения об уязвимостях в открытых Issues. Отправьте приватный отчёт через [GitHub Private Vulnerability Reporting](https://github.com/NvcLab/HubSupports-issues/security/advisories/new) или напишите в [@NVCLabSupportBot](https://t.me/NVCLabSupportBot) — подробнее в [SECURITY.md](SECURITY.md).
+Пожалуйста, **не публикуйте** сообщения об уязвимостях в открытых Issues. Отправьте приватный отчёт через [GitHub Private Vulnerability Reporting](https://github.com/NvcLab/nvclab-issues/security/advisories/new) или напишите в [@NVCLabSupportBot](https://t.me/NVCLabSupportBot) — подробнее в [SECURITY.md](SECURITY.md).
 
 ### Связь и поддержка
 
