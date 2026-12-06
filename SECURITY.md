@@ -11,14 +11,10 @@
 
 ### Reporting a Vulnerability
 
-Please **do not** open a public GitHub issue for security vulnerabilities.
+Please **do not** open a public GitHub issue for security vulnerabilities in any **NvcLab** product (HubSupports, GameHub, or other services).
 
-Instead, report security issues privately using one of these channels:
-- **GitHub Private Vulnerability Reporting (recommended):** submit a private report via [Security Advisories](https://github.com/NvcLab/HubSupports-issues/security/advisories/new) (visible only to repository maintainers and you).
-- **Telegram Support Bot:** contact [@NVCLabSupportBot](https://t.me/NVCLabSupportBot).
-
-Please include:
-- A description of the vulnerability and the affected component (Telegram bot, Operator Web Dashboard, Telegram Mini App, Web Widget, or API).
+Instead, report security issues privately via our Telegram support bot [@NVCLabSupportBot](https://t.me/NVCLabSupportBot) with:
+- The affected product and component (e.g. HubSupports Bot / Mini App / Widget, GameHub Web / Auth / API).
 - Minimal steps to reproduce or a proof of concept.
 - Potential impact assessment.
 
@@ -30,14 +26,10 @@ We will acknowledge your report, discuss details privately, and coordinate a fix
 
 ### Сообщение об уязвимости
 
-Пожалуйста, **не создавайте** публичные GitHub Issues для сообщений об уязвимостях безопасности.
+Пожалуйста, **не создавайте** публичные GitHub Issues для сообщений об уязвимостях безопасности в любых продуктах **NvcLab** (HubSupports, GameHub и других сервисах).
 
-Передайте информацию приватно одним из способов:
-- **GitHub Private Vulnerability Reporting (рекомендуется):** отправьте приватный отчёт через [Security Advisories](https://github.com/NvcLab/HubSupports-issues/security/advisories/new) (его видят только вы и мейнтейнеры репозитория).
-- **Telegram-бот поддержки:** напишите в [@NVCLabSupportBot](https://t.me/NVCLabSupportBot).
-
-Пожалуйста, укажите:
-- Описание уязвимости и затронутый компонент (Telegram-бот, веб-панель операторов, Telegram Mini App, веб-виджет или API).
+Передайте информацию приватно через нашего Telegram-бота поддержки [@NVCLabSupportBot](https://t.me/NVCLabSupportBot), указав:
+- Затронутый продукт и компонент (например: HubSupports Бот / Mini App / Виджет, GameHub Сайт / Авторизация / API).
 - Минимальные шаги воспроизведения или PoC.
 - Оценку возможного влияния.
 

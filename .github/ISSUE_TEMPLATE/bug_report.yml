@@ -1,5 +1,5 @@
 name: Bug Report / Сообщить об ошибке
-description: Report a bug or unexpected behavior in HubSupports / Сообщить о баге или некорректной работе
+description: Report a bug in HubSupports, GameHub, or another NvcLab product / Сообщить об ошибке в продуктах NvcLab
 title: "[Bug]: "
 labels:
   - bug
@@ -8,11 +8,23 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thanks for helping improve **HubSupports**! You can write in **English or Russian**.
-        Please **remove any bot tokens, API keys, passwords, or private user data** before submitting.
+        Thanks for helping improve **NvcLab** products! You can write in **English or Russian**.
+        Please **remove any tokens, API keys, passwords, or private user data** before submitting.
 
-        Спасибо за помощь в улучшении **HubSupports**! Писать можно на **русском или английском**.
-        Пожалуйста, **удалите токены ботов, API-ключи, пароли и личные данные** перед отправкой.
+        Спасибо за помощь в улучшении продуктов **NvcLab**! Писать можно на **русском или английском**.
+        Пожалуйста, **удалите токены, API-ключи, пароли и личные данные** перед отправкой.
+
+  - type: dropdown
+    id: product
+    attributes:
+      label: Product / Продукт
+      description: Which NvcLab project does this bug affect? / К какому продукту относится ошибка?
+      options:
+        - HubSupports
+        - GameHub
+        - Other / Другое
+    validations:
+      required: true
 
   - type: dropdown
     id: component
@@ -20,11 +32,15 @@ body:
       label: Affected Component / Затронутый компонент
       description: Where did the issue occur? / Где возникла проблема?
       options:
-        - Telegram Bot / Telegram-бот
-        - Operator Web Dashboard / Веб-панель оператора
-        - Telegram Mini App
-        - Web Widget / Веб-виджет
-        - Billing (TON / Telegram Stars) / Биллинг
+        - GameHub — Browser Game / Игра в браузере
+        - GameHub — Catalog, Search & UI / Каталог, поиск и интерфейс
+        - GameHub — Google Auth, Account & Saves / Вход, аккаунт и сохранения
+        - GameHub — Global Stats & Leaderboard / Статистика и лидерборд
+        - HubSupports — Telegram Bot / Telegram-бот
+        - HubSupports — Operator Web Dashboard / Веб-панель оператора
+        - HubSupports — Telegram Mini App
+        - HubSupports — Web Widget / Веб-виджет
+        - HubSupports — Billing (TON / Telegram Stars) / Биллинг
         - Localization (EN / RU / UK) / Переводы и локализация
         - Other / Другое
     validations:
@@ -71,8 +87,8 @@ body:
     id: environment
     attributes:
       label: Environment / Окружение
-      description: OS, browser or Telegram client version, and app version (if known). / ОС, браузер или клиент Telegram, версия приложения (если известна).
-      placeholder: "e.g. iOS 18, Telegram 11.x / Chrome 131 on macOS"
+      description: OS, device, browser, or Telegram client. / ОС, устройство, браузер или клиент Telegram.
+      placeholder: "e.g. Android 15 Chrome / iOS 18 Safari / Arch Linux Firefox"
     validations:
       required: false
 

@@ -1,5 +1,5 @@
 name: Feature Request / Предложить улучшение
-description: Suggest a new feature or enhancement for HubSupports / Предложить новую функцию или доработку
+description: Suggest a new feature or improvement for any NvcLab product / Предложить новую функцию или доработку
 title: "[Feature]: "
 labels:
   - enhancement
@@ -8,21 +8,36 @@ body:
   - type: markdown
     attributes:
       value: |
-        Have an idea to make **HubSupports** better? You can write in **English or Russian**.
+        Have an idea to make **NvcLab** products better? You can write in **English or Russian**.
 
-        Есть идея, как сделать **HubSupports** лучше? Писать можно на **русском или английском**.
+        Есть идея, как сделать продукты **NvcLab** лучше? Писать можно на **русском или английском**.
+
+  - type: dropdown
+    id: product
+    attributes:
+      label: Product / Продукт
+      description: Which product is this suggestion for? / К какому продукту относится предложение?
+      options:
+        - HubSupports
+        - GameHub
+        - Other / Другое
+    validations:
+      required: true
 
   - type: dropdown
     id: component
     attributes:
       label: Component / Компонент
-      description: Which part of HubSupports does this apply to? / К какой части HubSupports относится предложение?
+      description: Which area does this apply to? / К какой части относится предложение?
       options:
-        - Telegram Bot / Telegram-бот
-        - Operator Web Dashboard / Веб-панель оператора
-        - Telegram Mini App
-        - Web Widget / Веб-виджет
-        - Billing (TON / Telegram Stars) / Биллинг
+        - GameHub — Games & Controls / Игры и управление
+        - GameHub — Stats, Profile & Social / Статистика, профиль и приватность
+        - GameHub — UI, Themes & Mobile / Интерфейс, темы и мобильная версия
+        - HubSupports — Telegram Bot / Telegram-бот
+        - HubSupports — Operator Web Dashboard / Веб-панель оператора
+        - HubSupports — Telegram Mini App
+        - HubSupports — Web Widget / Веб-виджет
+        - HubSupports — Billing (TON / Telegram Stars) / Биллинг
         - Localization (EN / RU / UK) / Переводы и локализация
         - General / Общее
     validations:
@@ -32,7 +47,7 @@ body:
     id: problem
     attributes:
       label: Problem or Use Case / Проблема или сценарий использования
-      description: What problem does this solve or what workflow would it improve? / Какую задачу это решает или какой сценарий улучшит?
+      description: What problem does this solve or what workflow would it improve? / Какую задачу это решает?
     validations:
       required: true
 
@@ -48,6 +63,6 @@ body:
     id: context
     attributes:
       label: Additional Context / Дополнительный контекст
-      description: Examples, mockups, screenshots, or alternatives you considered. / Примеры, макеты, скриншоты или альтернативы.
+      description: Examples, mockups, or screenshots. / Примеры, макеты или скриншоты.
     validations:
       required: false

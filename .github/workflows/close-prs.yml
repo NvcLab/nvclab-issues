@@ -16,17 +16,17 @@ jobs:
         with:
           script: |
             const body = [
-              "Thank you for your interest in **HubSupports**!",
+              "Thank you for your interest in **NvcLab**!",
               "",
-              "This repository is a public issue tracker only — the source code is maintained privately, so Pull Requests are automatically closed.",
-              "If you'd like to report a bug or suggest an improvement, please open an [Issue](https://github.com/NvcLab/HubSupports-issues/issues/new/choose).",
+              "This repository is a public issue tracker only — source code is maintained privately, so Pull Requests are automatically closed.",
+              "To report a bug, suggest a feature, or propose a game, please open an [Issue](https://github.com/NvcLab/nvclab-issues/issues/new/choose).",
               "",
               "---",
               "",
-              "Спасибо за интерес к **HubSupports**!",
+              "Спасибо за интерес к **NvcLab**!",
               "",
               "Этот репозиторий используется только как публичный трекер задач — исходный код ведётся приватно, поэтому Pull Requests закрываются автоматически.",
-              "Чтобы сообщить об ошибке или предложить улучшение, пожалуйста, создайте [Issue](https://github.com/NvcLab/HubSupports-issues/issues/new/choose)."
+              "Чтобы сообщить об ошибке или предложить идею, пожалуйста, создайте [Issue](https://github.com/NvcLab/nvclab-issues/issues/new/choose)."
             ].join("\n");
 
             await github.rest.issues.createComment({

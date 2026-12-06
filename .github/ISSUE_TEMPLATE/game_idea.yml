@@ -1,0 +1,44 @@
+name: Game Idea / Предложить игру (GameHub)
+description: Suggest a new browser game for GameHub / Предложить новую игру для GameHub
+title: "[Game Idea]: "
+labels:
+  - game-idea
+  - "product: gamehub"
+  - triage
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Suggest a browser game you'd like to see on **[GameHub](https://gamehub.nvclab.com)**! You can write in **English or Russian**.
+
+        Предложите браузерную игру, которую хотели бы увидеть в **[GameHub](https://gamehub.nvclab.com)**! Писать можно на **русском или английском**.
+
+  - type: input
+    id: game_name
+    attributes:
+      label: Game Name / Название игры
+      placeholder: "e.g. Tetris, Minesweeper, 2048 / Тетрис, Сапёр, 2048"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: genre
+    attributes:
+      label: Genre / Жанр
+      options:
+        - Arcade / Аркада
+        - Puzzle / Головоломка
+        - Board & Cards / Настольные и карточные
+        - Strategy / Стратегия
+        - Multiplayer / Мультиплеер
+        - Other / Другое
+    validations:
+      required: true
+
+  - type: textarea
+    id: gameplay
+    attributes:
+      label: Gameplay & Rules / Геймплей и правила
+      description: Describe how the game plays and what should be saved or ranked. / Опишите правила, управление (ПК/телефон) и что сохранять в рекорды.
+    validations:
+      required: true

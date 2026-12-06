@@ -1,4 +1,4 @@
-# HubSupports — Public Issue Tracker
+# NvcLab — Public Issue Tracker
 
 <p align="center">
   <a href="#english">🇬🇧 English</a> •
@@ -9,17 +9,27 @@
 
 ## English
 
-Welcome to the official public issue tracker for **[HubSupports](https://hs.nvclab.com/miniapp/)** — a multi-tenant Telegram support platform combining client support bots, an operator web dashboard, and a Telegram Mini App.
+Welcome to the official public issue tracker for **NvcLab** products.
 
-> **Note:** The HubSupports source code is maintained in a private repository. This public repository is dedicated exclusively to bug reports, feature requests, and status updates.
+> **Note:** Product source code is maintained in private repositories. This public repository is dedicated to bug reports, feature requests, game ideas, and public status updates across all NvcLab projects.
+
+### Covered Products
+
+| Product | URL | Label | Description |
+| :--- | :--- | :--- | :--- |
+| **HubSupports** | [hs.nvclab.com/miniapp/](https://hs.nvclab.com/miniapp/) | `product: hubsupports` | Telegram support bots, operator web dashboard, and Mini App |
+| **GameHub** | [gamehub.nvclab.com](https://gamehub.nvclab.com) | `product: gamehub` | Browser game hub with cloud saves and leaderboards |
+| **Other / Future** | — | `product: other` | General NvcLab requests or upcoming projects |
 
 ### How to Submit an Issue
 
-1. **Search first** — Check [existing issues](https://github.com/NvcLab/HubSupports-issues/issues) to make sure your problem or idea hasn't already been reported. If it has, add a 👍 reaction or extra context in a comment.
-2. **Choose a template** — Open a new issue using one of our structured forms:
-   - [Report a Bug](https://github.com/NvcLab/HubSupports-issues/issues/new?template=bug_report.yml)
-   - [Request a Feature](https://github.com/NvcLab/HubSupports-issues/issues/new?template=feature_request.yml)
-3. **Include clear details** — Provide reproduction steps, affected component, environment (OS / Telegram client / browser), and screenshots when possible. **Never include tokens, passwords, or private user data.**
+1. **Search first** — Check [existing issues](https://github.com/NvcLab/nvclab-issues/issues) to avoid duplicates. If an issue already exists, add a 👍 reaction or extra context in a comment.
+2. **Choose a template** — Open a new issue using one of the forms:
+   - [Report a Bug](https://github.com/NvcLab/nvclab-issues/issues/new?template=bug_report.yml)
+   - [Request a Feature](https://github.com/NvcLab/nvclab-issues/issues/new?template=feature_request.yml)
+   - [Suggest a Game (GameHub)](https://github.com/NvcLab/nvclab-issues/issues/new?template=game_idea.yml)
+3. **Select the product** — Pick **HubSupports**, **GameHub**, or **Other** in the form; the `product:*` label is applied automatically.
+4. **Keep secrets private** — Never post tokens, passwords, or private user data.
 
 ### Issue Lifecycle
 
@@ -47,17 +57,27 @@ This repository does not host source code, so Pull Requests are automatically cl
 
 ## Русский
 
-Добро пожаловать в официальный публичный трекер задач **[HubSupports](https://hs.nvclab.com/miniapp/)** — мультитенантной платформы поддержки в Telegram (боты поддержки, веб-панель операторов и Telegram Mini App).
+Добро пожаловать в официальный публичный трекер задач для проектов **NvcLab**.
 
-> **Важно:** Исходный код HubSupports находится в приватном репозитории. Этот публичный репозиторий предназначен исключительно для сообщений об ошибках, предложений по улучшению и отслеживания статусов.
+> **Важно:** Исходный код проектов находится в приватных репозиториях. Этот публичный репозиторий предназначен для сообщений об ошибках, предложений по улучшению, идей игр и отслеживания статусов по всем продуктам NvcLab.
+
+### Проекты в трекере
+
+| Продукт | Ссылка | Лейбл | Описание |
+| :--- | :--- | :--- | :--- |
+| **HubSupports** | [hs.nvclab.com/miniapp/](https://hs.nvclab.com/miniapp/) | `product: hubsupports` | Боты поддержки в Telegram, панель операторов и Mini App |
+| **GameHub** | [gamehub.nvclab.com](https://gamehub.nvclab.com) | `product: gamehub` | Игровой хаб с браузерными играми, сохранениями и статистикой |
+| **Другие проекты** | — | `product: other` | Общие вопросы по NvcLab и будущие сервисы |
 
 ### Как сообщить о проблеме или предложить идею
 
-1. **Проверьте существующие задачи** — Посмотрите [список открытых и закрытых Issues](https://github.com/NvcLab/HubSupports-issues/issues), чтобы не создавать дубликат. Если похожая задача уже есть, поставьте 👍 или дополните её в комментариях.
+1. **Проверьте существующие задачи** — Посмотрите [список Issues](https://github.com/NvcLab/nvclab-issues/issues), чтобы не создавать дубликат. Если похожая задача уже есть, поставьте 👍 или дополните её в комментариях.
 2. **Выберите шаблон** — Создайте задачу через одну из форм:
-   - [Сообщить об ошибке (Bug Report)](https://github.com/NvcLab/HubSupports-issues/issues/new?template=bug_report.yml)
-   - [Предложить улучшение (Feature Request)](https://github.com/NvcLab/HubSupports-issues/issues/new?template=feature_request.yml)
-3. **Опишите детали** — Укажите шаги для воспроизведения, затронутый компонент, окружение (ОС / клиент Telegram / браузер) и приложите скриншоты, если возможно. **Никогда не публикуйте токены ботов, пароли и персональные данные пользователей.**
+   - [Сообщить об ошибке (Bug Report)](https://github.com/NvcLab/nvclab-issues/issues/new?template=bug_report.yml)
+   - [Предложить улучшение (Feature Request)](https://github.com/NvcLab/nvclab-issues/issues/new?template=feature_request.yml)
+   - [Предложить игру для GameHub (Game Idea)](https://github.com/NvcLab/nvclab-issues/issues/new?template=game_idea.yml)
+3. **Выберите продукт** — Укажите **HubSupports**, **GameHub** или **Другое** в форме, нужный лейбл `product:*` проставится автоматически.
+4. **Не публикуйте секреты** — Никогда не прикладывайте токены, пароли и персональные данные.
 
 ### Жизненный цикл задачи
 
@@ -65,7 +85,7 @@ This repository does not host source code, so Pull Requests are automatically cl
 | :--- | :--- |
 | `triage` | Новая задача, ожидает первичной проверки. |
 | `needs-info` | Нужны дополнительные данные для воспроизведения или уточнения. |
-| `confirmed` | Проблема подтверждена командой и принята в работу. |
+| `confirmed` | Задача подтверждена и принята в работу. |
 | `in-progress` | Исправление или реализация уже ведётся в приватном репозитории. |
 | `duplicate` / `wontfix` / `invalid` | Задача закрыта как дубликат или вне рамок проекта. |
 
@@ -75,7 +95,7 @@ This repository does not host source code, so Pull Requests are automatically cl
 
 ### Связь и поддержка
 
-Для прямой связи, вопросов по аккаунту или приватных обращений используйте нашего Telegram-бота: [@NVCLabSupportBot](https://t.me/NVCLabSupportBot).
+Для прямой связи, вопросов по аккаунту или приватных обращений используйте Telegram-бота: [@NVCLabSupportBot](https://t.me/NVCLabSupportBot).
 
 ### Pull Requests
 

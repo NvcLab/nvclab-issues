@@ -2,7 +2,13 @@ blank_issues_enabled: false
 contact_links:
   - name: Telegram Support / Поддержка в Telegram (@NVCLabSupportBot)
     url: https://t.me/NVCLabSupportBot
-    about: Direct support, general questions, or private contact via Telegram / Прямая связь, вопросы и приватные обращения в Telegram.
+    about: Direct support, account questions, or private inquiries / Прямая связь, вопросы по аккаунту и приватные обращения.
   - name: Security Vulnerability / Уязвимость безопасности
-    url: https://github.com/NvcLab/HubSupports-issues/security/advisories/new
-    about: Report security vulnerabilities privately via GitHub Security Advisories or @NVCLabSupportBot. / Сообщайте об уязвимостях приватно через GitHub Security Advisories или @NVCLabSupportBot.
+    url: https://github.com/NvcLab/nvclab-issues/blob/main/SECURITY.md
+    about: Do not report security vulnerabilities publicly. Contact @NVCLabSupportBot privately. / Не публикуйте уязвимости открыто — пишите в @NVCLabSupportBot.
+  - name: GameHub
+    url: https://gamehub.nvclab.com
+    about: Play browser games / Игровой хаб
+  - name: HubSupports
+    url: https://hs.nvclab.com/miniapp/
+    about: Telegram support platform / Платформа поддержки в Telegram
